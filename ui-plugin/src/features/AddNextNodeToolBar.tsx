@@ -190,7 +190,7 @@ const makeAddNextNodeToolbar = (pluginConfiguration: PluginConfiguration) => {
                             size={BUTTON_SIZE}
                         >
                             <span className="fa-layers fa-fw">
-                                <Icon icon={nodeType.ui?.icon || 'plus'} hoverStyle="brand" size="lg" />
+                                <Icon icon={nodeType.ui?.icon || 'plus'} size="lg" />
                                 <Icon icon="circle" color="primaryBlue" transform="shrink-3 down-10 right-10" />
                                 <Icon icon="plus" transform="shrink-7 down-10 right-10" />
                             </span>
